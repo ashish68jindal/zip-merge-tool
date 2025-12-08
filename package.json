@@ -7,12 +7,6 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "code-push": "^4.2.3",
-    "code-push-server": "^5.7.1",
-    "diff": "^5.2.0",
-    "fs-extra": "^11.3.2",
-    "yauzl": "^2.10.0",
-    "yazl": "^2.5.1",
     "@azure/data-tables": "^13.2.2",
     "@azure/identity": "^4.2.1",
     "@azure/keyvault-secrets": "^4.7.0",
@@ -20,12 +14,16 @@
     "@azure/storage-queue": "^12.13.0",
     "applicationinsights": "^2.7.0",
     "body-parser": "^1.20.2",
+    "code-push": "^4.2.3",
+    "code-push-server": "^5.7.1",
     "cookie-session": "^2.0.0",
+    "diff": "^5.2.0",
     "ejs": "^3.1.10",
     "email-validator": "1.0.3",
     "express": "^4.21.2",
     "express-domain-middleware": "0.1.0",
     "express-rate-limit": "^7.4.0",
+    "fs-extra": "^11.3.2",
     "multer": "^1.4.5-lts.1",
     "node-deepcopy": "0.1.1",
     "passport": "^0.6.0",
@@ -41,20 +39,23 @@
     "stream-to-array": "^2.3.0",
     "streamifier": "0.1.1",
     "superagent": "^8.0.9",
-    "try-json": "1.0.0"
+    "try-json": "1.0.0",
+    "yauzl": "^2.10.0",
+    "yazl": "^2.5.1"
   },
   "devDependencies": {
     "@types/diff": "^5.0.3",
-    "@types/fs-extra": "^11.0.4",
-    "@types/node": "^20.11.5",
-    "@types/yauzl": "^2.10.3",
-    "@types/yazl": "^3.3.0",
-    "typescript": "^5.4.0",
     "@types/express": "^4.17.17",
+    "@types/fs-extra": "^11.0.4",
     "@types/jest": "^29.5.1",
     "@types/mocha": "^10.0.1",
     "@types/multer": "^1.4.7",
+    "@types/node": "^20.11.5",
     "@types/q": "^1.5.5",
+    "@types/streamifier": "^0.1.2",
+    "@types/superagent": "^8.1.9",
+    "@types/yauzl": "^2.10.3",
+    "@types/yazl": "^3.3.0",
     "@typescript-eslint/eslint-plugin": "^6.0.0",
     "@typescript-eslint/parser": "^6.0.0",
     "dotenv": "^16.0.3",
@@ -62,6 +63,7 @@
     "prettier": "^2.8.8",
     "rimraf": "^5.0.1",
     "shx": "^0.3.4",
-    "supertest": "^6.3.3"
+    "supertest": "^6.3.3",
+    "typescript": "^5.4.0"
   }
 }

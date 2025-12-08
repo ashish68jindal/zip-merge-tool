@@ -6,6 +6,8 @@ import path from "path";
 // import { generateDiffManifestFromTwoZips } from "code-push/script/generateDiffManifest";
 // import { updateDiffPackage } from "code-push/script/updateDiffPackage";
 import { generatePackageManifestFromZip } from "./hash-utils";
+import { PackageDiffer } from "./package-diffing";
+
 
 /**
  * Real CodePush Merge:
@@ -18,11 +20,20 @@ export async function mergeWithCodePush(zipA: string, zipB: string, zipC: string
   console.log("Generating manifest diff using CodePush...");
 
   // Step 1: compute package hashes (CodePush does this)
-  const hashA = await generatePackageManifestFromZip(zipA);
-  // const hashB = await generatePackageHashFromZip(zipB);
+  const hashA:any = await generatePackageManifestFromZip(zipA);
+  const hashB:any = await generatePackageManifestFromZip(zipB);
 
   console.log("Old hash:", hashA);
-  // console.log("New hash:", hashB);
+  console.log("New hash:", hashB);
+
+  const oldManifest = hashA;
+  const newManifest = hashB;
+
+  // If the manifests are identical, no need to merge
+  const data=  PackageDiffer.generateDiffArchive(oldManifest, newManifest, zipC)
+
+  console.log("Diff archive generated:", data);
+
 
   // // Step 2: Generate diff manifest (CodePush-style)
   // const diffManifest = await generateDiffManifestFromTwoZips(zipA, zipB);
